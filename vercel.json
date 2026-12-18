@@ -1,0 +1,24 @@
+{
+  "redirects": [
+    { "source": "/portfolio-events.html", "destination": "/#eventos", "permanent": false },
+    { "source": "/es/portafolio-eventos.html", "destination": "/es/#eventos", "permanent": false },
+    { "source": "/services.html", "destination": "/#trabajo", "permanent": false },
+    { "source": "/contact.html", "destination": "/#contacto", "permanent": false },
+    { "source": "/testimonials.html", "destination": "/#clientes", "permanent": false },
+    { "source": "/videos.html", "destination": "/#clientes", "permanent": false },
+    { "source": "/portfolio.html", "destination": "/#trabajo", "permanent": false },
+    { "source": "/portfolio-fashion.html", "destination": "/#pasarela", "permanent": false },
+    { "source": "/portfolio-quince.html", "destination": "/#quinceaneras", "permanent": false },
+    { "source": "/portfolio-weddings.html", "destination": "/#bodas", "permanent": false },
+    { "source": "/portfolio-(women|men).html", "destination": "/#retratos", "permanent": false },
+    { "source": "/es/servicios.html", "destination": "/es/#trabajo", "permanent": false },
+    { "source": "/es/contacto.html", "destination": "/es/#contacto", "permanent": false },
+    { "source": "/es/testimonios.html", "destination": "/es/#clientes", "permanent": false },
+    { "source": "/es/videos.html", "destination": "/es/#clientes", "permanent": false },
+    { "source": "/es/portafolio.html", "destination": "/es/#trabajo", "permanent": false },
+    { "source": "/es/portafolio-pasarela.html", "destination": "/es/#pasarela", "permanent": false },
+    { "source": "/es/portafolio-quinceaneras.html", "destination": "/es/#quinceaneras", "permanent": false },
+    { "source": "/es/portafolio-bodas.html", "destination": "/es/#bodas", "permanent": false },
+    { "source": "/es/portafolio-(mujeres|hombres).html", "destination": "/es/#retratos", "permanent": false }
+  ]
+}
